@@ -1,0 +1,7 @@
+body {
+  background-color: #8abae4; /* or any color you prefer */
+}
+.card {
+  background-color: rgba(56, 200, 109, 0.944);
+  box-shadow: 0 0 10px rgba(101, 22, 22, 0.778);
+}
