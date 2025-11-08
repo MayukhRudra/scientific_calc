@@ -1,2 +1,2 @@
 # scientific_calc
-web based scentific calculator
+web based scientific calculator
